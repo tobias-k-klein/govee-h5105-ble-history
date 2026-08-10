@@ -1,6 +1,6 @@
 # Govee H5105 BLE history
 
-An independent Python implementation of the local Bluetooth Low Energy history
+An 100% vibe coded, independent Python implementation of the local Bluetooth Low Energy history
 protocol used by the Govee H5105 thermometer/hygrometer.
 
 It downloads timestamped temperature and humidity readings directly from the
